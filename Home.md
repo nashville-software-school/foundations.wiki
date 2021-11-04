@@ -1,28 +1,22 @@
 # Nashville Software School
 
 ## Foundations Course
-
-### What is the "Foundations Course"?
-
-> Incoming students are required to complete the Foundations Course, formerly known as "pre-work", to get started on HTML, CSS, and JavaScript before they attend NSS.
+Incoming students are required to complete the Foundations Course, formerly known as "pre-work", to get started on HTML, CSS, and JavaScript before they attend NSS.
 
 ## Foundations Sessions
+We run the Foundations Sessions so students can ask questions, have someone walk through code with them, and talk to a REAL human being about the concepts covered in the Foundations Course. We're serving as a resource for them as they are working through the Foundations Course if they choose to take advantage of this resource.
 
 ### When/Where do these sessions take place?
 
-> Foundations Sessions are once a week over Zoom, from 5pm-7pm.
+> Foundations Sessions are once a week over Zoom, from 5 pm-7 pm.
 
-### What is a Foundations Session?
+### What is the general vibe of a session?
 
 > These sessions are meant to be casual, so if you get through all of the exercises and you still have time left feel free to have them ask questions about being a student at NSS, life after NSS, anything they want to go over again, etc.
 
-### What happens at a Foundations Session?
+### What kind of content is covered?
 
 > Each week we go over a different set of exercises that cover conditionals, iteration, objects, and functions.
-
-### Why do we have them?
-
-> We run the Foundations Sessions so students can ask questions, have someone walk through code with them, and talk to a REAL human being about the concepts covered in the Foundations Course. We're serving as a resource for them as they are working through the Foundations Course, if they choose to take advantage of this resource.
 
 ### Are students required to attend?
 
@@ -62,9 +56,9 @@
 
 ### Are the students supposed to participate?
 
-> YES!! These sessions are _for_ the students, and the more they participate, the better! Do your best to engage with the students as much as possible. Asking for their input, and remind them that "wrong answers" are welcome!
+> YES!! These sessions are _for_ the students, and the more they participate, the better! Do your best to engage with the students as much as possible by asking for their input, and reminding them that "wrong" answers are welcome!
 
-### What if they are not saying anything?
+### What if the students are not saying anything?
 
 > It's normal for incoming students to be quiet or shy, especially at first. Remember, they haven't had the NSS Experience yet! Just do your best to keep the mood light, positive, and encouraging.
 
@@ -74,10 +68,4 @@
 | 2 | [Week 2 Exercises](https://codesandbox.io/s/conditionals-2-multiple-conditions-d6kxy) |
 | 3 | [Week 3 Exercises](https://codesandbox.io/s/conditionals-3-switch-statements-qyld5)|
 
-## Important Notes
 
-1. Do not use your actual text editor to work in (CodeSandbox isn't the best, but the students won't have to worry about installing anything too early).
-1. Things that incoming students have seen/used in the Foundations Course:
-    * The use of `let` and `const`
-    * String interpolation
-    * Arrow function syntax
