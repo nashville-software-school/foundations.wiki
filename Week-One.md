@@ -1,4 +1,4 @@
-#### [Conditions](https://codesandbox.io/s/conditionals-1-single-conditions-t3133?file=/src/index.js)
+#### [Conditions](https://codesandbox.io/s/conditionals-1-single-conditions-t8und?file=/src/index.js)
 
 * Introduce basic syntax used to declare variables and assign value to them
 * Discuss the difference between `let` and `const`
