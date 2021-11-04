@@ -70,9 +70,9 @@
 
 | Session # | CodeSandbox Link |
 | :---: | -------- |
-| 1 | [Week 1 Exercises]() |
-| 2 | [Week 2 Exercises]() |
-| 3 | [Week 3 Exercises]()|
+| 1 | [Week 1 Exercises](https://codesandbox.io/s/conditionals-1-single-conditions-t8und) |
+| 2 | [Week 2 Exercises](https://codesandbox.io/s/conditionals-2-multiple-conditions-d6kxy) |
+| 3 | [Week 3 Exercises](https://codesandbox.io/s/conditionals-3-switch-statements-qyld5)|
 
 ## Important Notes
 
