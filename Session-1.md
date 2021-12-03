@@ -1,4 +1,4 @@
-#### [Conditions](https://codesandbox.io/s/conditionals-1-single-conditions-t8und?file=/src/index.js)
+#### [Conditions](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises1/conditionals?file=/src/index.js)
 
 * Introduce basic syntax used to declare variables and assign value to them
 * Discuss the difference between `let` and `const`
@@ -7,7 +7,7 @@
 * Introduce basic syntax and structure of an `if` statement
 * Write an `if...else` statement that will perform one of two possible operations based on a single condition
 
-#### [Iteration](https://codesandbox.io/s/iteration-1-simple-iteration-of-a-collection-pmhmy?file=/src/index.js)
+#### [Iteration](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises1/iteration?file=/src/index.js)
 
 * Introduce basic syntax and structure of an _array_
 * Discuss _index positions_ and _zero-indexing_
@@ -19,13 +19,13 @@
 * Use _bracket notation_ to access values at specific _index positions_ of an array
 * Use the `.push()` array method to append value to an array
 
-#### [Intro to Objects](https://codesandbox.io/s/objects-1-introduction-and-syntax-jo1g1?file=/src/index.js)
+#### [Intro to Objects](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises1/objects?file=/src/index.js)
 
 * Introduce basic syntax and structure of an _object_
 * defining keys and assigning values to them
 * accessing the property values using dot notation
 
-#### [Intro to Functions](https://codesandbox.io/s/functions-intro-1-introduction-and-syntax-uq5xf?file=/src/index.js)
+#### [Intro to Functions](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises1/functions?file=/src/index.js)
 
 * syntax and structure
 * parameters and arguments
