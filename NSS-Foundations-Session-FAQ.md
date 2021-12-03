@@ -20,7 +20,7 @@ We run the Foundations Sessions so students can ask questions, have someone walk
 | :---: | -------- |
 | 1 | [Week 1 Exercises](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises1/conditionals?file=/src/index.js) |
 | 2 | [Week 2 Exercises](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises2/conditionals?file=/src/index.js) |
-| 3 | [Week 3 Exercises](hhttps://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises3/conditionals?file=/src/index.js)|
+| 3 | [Week 3 Exercises](https://codesandbox.io/s/github/nashville-software-school/foundations/tree/main/codeSandbox/exercises3/conditionals?file=/src/index.js)|
 
 ### Are students required to attend?
 
