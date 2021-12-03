@@ -18,6 +18,12 @@ We run the Foundations Sessions so students can ask questions, have someone walk
 
 > Each week we go over a different set of exercises that cover conditionals, iteration, objects, and functions.
 
+| Session # | CodeSandbox Link |
+| :---: | -------- |
+| 1 | [Week 1 Exercises](https://codesandbox.io/s/conditionals-1-single-conditions-t8und) |
+| 2 | [Week 2 Exercises](https://codesandbox.io/s/conditionals-2-multiple-conditions-d6kxy) |
+| 3 | [Week 3 Exercises](https://codesandbox.io/s/conditionals-3-switch-statements-qyld5)|
+
 ### Are students required to attend?
 
 > Nope! These sessions are optional to incoming students and they're free to come and go as they please.
@@ -62,10 +68,5 @@ We run the Foundations Sessions so students can ask questions, have someone walk
 
 > It's normal for incoming students to be quiet or shy, especially at first. Remember, they haven't had the NSS Experience yet! Just do your best to keep the mood light, positive, and encouraging.
 
-| Session # | CodeSandbox Link |
-| :---: | -------- |
-| 1 | [Week 1 Exercises](https://codesandbox.io/s/conditionals-1-single-conditions-t8und) |
-| 2 | [Week 2 Exercises](https://codesandbox.io/s/conditionals-2-multiple-conditions-d6kxy) |
-| 3 | [Week 3 Exercises](https://codesandbox.io/s/conditionals-3-switch-statements-qyld5)|
 
 
