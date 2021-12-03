@@ -1,5 +1,3 @@
-# Nashville Software School
-
 ## Foundations Course
 Incoming students are required to complete the Foundations Course, formerly known as "pre-work", to get started on HTML, CSS, and JavaScript before they attend NSS.
 
